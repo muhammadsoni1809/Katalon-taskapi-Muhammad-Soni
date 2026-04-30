@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC002_GET id Books</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d748f55e-60c5-4972-aefb-0e64ae868e4d</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>6ad852a4-f917-42a1-a7d3-32b53a384979</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>35cd01f0-98bc-4bcb-9dc6-79d521fcece6</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>e950f487-b6c1-4f91-be95-e6f968d27a91</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>ab2efae1-e9eb-43ff-b769-d4c0251d0b32</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>9608e717-a497-469e-b490-89b8bd8182fe</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>953eefd6-dfb5-4d36-bf90-7d6f0513c61e</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'17'</defaultValue>
+      <description></description>
+      <id>6ad852a4-f917-42a1-a7d3-32b53a384979</id>
+      <masked>false</masked>
+      <name>id</name>
+   </variable>
+   <variable>
+      <defaultValue>'Book 17'</defaultValue>
+      <description></description>
+      <id>35cd01f0-98bc-4bcb-9dc6-79d521fcece6</id>
+      <masked>false</masked>
+      <name>title</name>
+   </variable>
+   <variable>
+      <defaultValue>'Tugas 3 API'</defaultValue>
+      <description></description>
+      <id>e950f487-b6c1-4f91-be95-e6f968d27a91</id>
+      <masked>false</masked>
+      <name>description</name>
+   </variable>
+   <variable>
+      <defaultValue>'1700'</defaultValue>
+      <description></description>
+      <id>ab2efae1-e9eb-43ff-b769-d4c0251d0b32</id>
+      <masked>false</masked>
+      <name>pageCount</name>
+   </variable>
+   <variable>
+      <defaultValue>'Tugas 3 API'</defaultValue>
+      <description></description>
+      <id>9608e717-a497-469e-b490-89b8bd8182fe</id>
+      <masked>false</masked>
+      <name>excerpt</name>
+   </variable>
+   <variable>
+      <defaultValue>'2026-04-12T17:11:48.9815908+00:00'</defaultValue>
+      <description></description>
+      <id>953eefd6-dfb5-4d36-bf90-7d6f0513c61e</id>
+      <masked>false</masked>
+      <name>publishDate</name>
+   </variable>
+</TestCaseEntity>

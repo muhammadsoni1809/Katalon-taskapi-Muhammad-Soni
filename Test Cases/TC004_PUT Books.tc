@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC004_PUT Books</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0280100b-971e-4f0b-8bfd-31b9e312006f</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c0e9fcce-769c-4e7d-8e01-11f0a7af8663</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>79dcccf4-ebe3-4cf1-918f-fa124dff4ce0</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>637d092e-251c-424f-93b7-05e2b97a2ed8</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>d4114688-2884-485c-b580-fc112a4677e7</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>5b1c0baf-38fa-492e-82c3-ea771f71f501</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>bafa2592-c6f8-452a-91ad-85d3ad16550b</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'317'</defaultValue>
+      <description></description>
+      <id>c0e9fcce-769c-4e7d-8e01-11f0a7af8663</id>
+      <masked>false</masked>
+      <name>id</name>
+   </variable>
+   <variable>
+      <defaultValue>'Buku Belajar'</defaultValue>
+      <description></description>
+      <id>79dcccf4-ebe3-4cf1-918f-fa124dff4ce0</id>
+      <masked>false</masked>
+      <name>title</name>
+   </variable>
+   <variable>
+      <defaultValue>'Buku Sekolah'</defaultValue>
+      <description></description>
+      <id>637d092e-251c-424f-93b7-05e2b97a2ed8</id>
+      <masked>false</masked>
+      <name>description</name>
+   </variable>
+   <variable>
+      <defaultValue>'5'</defaultValue>
+      <description></description>
+      <id>d4114688-2884-485c-b580-fc112a4677e7</id>
+      <masked>false</masked>
+      <name>pageCount</name>
+   </variable>
+   <variable>
+      <defaultValue>'Belajar Membaca'</defaultValue>
+      <description></description>
+      <id>5b1c0baf-38fa-492e-82c3-ea771f71f501</id>
+      <masked>false</masked>
+      <name>excerpt</name>
+   </variable>
+   <variable>
+      <defaultValue>'2026-04-22T08:38:21.988Z'</defaultValue>
+      <description></description>
+      <id>bafa2592-c6f8-452a-91ad-85d3ad16550b</id>
+      <masked>false</masked>
+      <name>publishDate</name>
+   </variable>
+</TestCaseEntity>

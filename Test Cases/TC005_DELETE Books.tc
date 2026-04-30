@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC005_DELETE Books</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>40064f21-980a-4be3-9ee9-248a30aebf2b</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>ad14bf58-4eac-4865-8a42-3f6163f1d28d</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'317'</defaultValue>
+      <description></description>
+      <id>ad14bf58-4eac-4865-8a42-3f6163f1d28d</id>
+      <masked>false</masked>
+      <name>id</name>
+   </variable>
+</TestCaseEntity>
